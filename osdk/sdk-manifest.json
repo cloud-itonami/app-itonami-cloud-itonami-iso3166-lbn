@@ -1,0 +1,86 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-iso3166--v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiIso3166Lbn",
+  "ontologySha256": "b42424ae45165772a05ea0409ddcc0cb5b1b618ac5a0849b4b1fe76e4d30c079",
+  "ontologyMetadataSha256": "e197b4dc00d9a0b6d8f42e5c73578394ec02fd4db0e0cb4fa0c2fbb1ee98a4ee",
+  "sdkTreeSha256": "d1e318ef5ee0ec443a31ed09361a8fb3b876801abb76f9754fa65cae1d1d7912",
+  "fileCount": 19,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "b5eaba1cafec873fdc80fed1a524c98eaa76a6f1b6e895c691742126779f6053"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "d6d89e09f8120b94d50b92bac07bdd4bf3fed52e6f34e7d0eb9c9b153a96e27f"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "348d7600d07721d2c1ee0f27a758e4ac9c68de1d2d1ec4e577bd20d05e9fd5bc"
+    },
+    {
+      "path": "sdk/ontology/actions/advanceProcurementPhase.ts",
+      "sha256": "c952a248705f2a34b9d28002a58a683e02af8feee06350cb82fbf59331df6175"
+    },
+    {
+      "path": "sdk/ontology/actions/discloseBeneficialOwner.ts",
+      "sha256": "e77149f4bdc89e832ed6e0b4fbf1cae5264de64e627b8092b606a0409781b70b"
+    },
+    {
+      "path": "sdk/ontology/actions/flagUndisclosedOwnership.ts",
+      "sha256": "0aeb3b2bf9c15d14256837d6da1214075664a4d05be4bdea95607633b688c3db"
+    },
+    {
+      "path": "sdk/ontology/actions/registerMarketEntryEntity.ts",
+      "sha256": "5d4fd9de372257ec5bd560521a2e286d088cfb0ef0115ffd09977f8335e811fd"
+    },
+    {
+      "path": "sdk/ontology/actions/validateStatuteCurrency.ts",
+      "sha256": "97606fc3fc5e9fb459bc7b2a3a98e5b4a55c6a2894113c597844f80d6b568a4b"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "51f6e24a4d708131e215b13b061d477f2f3cf1b344b8b5bf6929f563c8520a15"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "8785a63ffd7bfce8754ed64bcd678731053bf2a0138f02e7768ed685efcd61da"
+    },
+    {
+      "path": "sdk/ontology/objects/IdaraAuthority.ts",
+      "sha256": "80dbc5124e1a2446760bf8a32c15e34ea0fad5b21e3e487975ab76f63639befe"
+    },
+    {
+      "path": "sdk/ontology/objects/MarhalahPhase.ts",
+      "sha256": "6b911cfa083526ddf82b610d92c5b91671cc8f137a5d8db1a0f526916c38fd99"
+    },
+    {
+      "path": "sdk/ontology/objects/MudakhilEntity.ts",
+      "sha256": "ee7a7b617fa6db9c4065a0677e9531a5ecc1e9fcf2277a4fc907c8eb58f1e353"
+    },
+    {
+      "path": "sdk/ontology/objects/MunafaqahProcurement.ts",
+      "sha256": "a28c65dd819c2009a4077287442184a26020763e0f6ce4e721af5435fa552a18"
+    },
+    {
+      "path": "sdk/ontology/objects/MushtriBeneficiary.ts",
+      "sha256": "43da360326bc122ee335970f55ea8a2ba5c02b16697306d20e4afd76a94f7562"
+    },
+    {
+      "path": "sdk/ontology/objects/QanunStatute.ts",
+      "sha256": "57e22436f0eb6c4c2a39bddadb9ea79fa95ffae3a260f22942f367dd5a422771"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
